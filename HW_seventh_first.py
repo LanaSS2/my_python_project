@@ -1,12 +1,8 @@
-def say_hi(name, age):
+def say_hi(name: str, age: int):
+    print(f"Hi. My name is {name} and I'm {age} years old")
+say_hi("Alex", 32)
+say_hi("Frank", 68)
 
- #print(f"Hi. My name is {name} and I'm {age} years old")
-  assert say_hi("Alex", 32)
-  return f"Hi. My name is {name} and I'm {age} years old"
-
-
-        #== "Hi. My name is Alex and I'm 32 years old"), 'Test1'
+#assert say_hi("Alex", 32) == "Hi. My name is Alex and I'm 32 years old", 'Test1'
 #assert say_hi("Frank", 68) == "Hi. My name is Frank and I'm 68 years old", 'Test2'
-
-
-#say_hi("Alice", 8)
+print('ОК')
